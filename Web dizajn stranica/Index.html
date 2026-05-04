@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marko Mihaljević</title>
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <!-- Importing Outfit font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <svg width="45" height="45" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"
+                style="vertical-align: middle;">
+                <rect width="100" height="100" fill="transparent" stroke="#ffffff" stroke-width="4" />
+                <text x="50" y="65" font-family="'Outfit', sans-serif" font-weight="700" font-size="48" fill="#ffffff"
+                    text-anchor="middle" letter-spacing="-2">MM</text>
+            </svg>
+        </a>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#qualifications">Qualifications</a>
+            <a href="#skills">Skills</a>
+            <a href="#awards">Awards</a>
+            <a href="#projects">Projects</a>
+            <a href="#management">Management</a>
+        </nav>
+        <!-- Mobile Menu Icon (Placeholder for functionality) -->
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm <span>Marko Mihaljević</span></h1>
+            <div class="text-animate">
+                <h3>Web designer</h3>
+            </div>
+            <p>My name is Marko Mihaljević, I am a fourth-year student at Srednja škola Ilok. I specialize in web design
+                in HTML and CSS languages.</p>
+            <div class="btn-box">
+                <a href="#about" class="btn">Discover More</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="home-sci">
+            <!-- Social Media Links Placeholders -->
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+
+        <div class="home-imgHover">
+            <img src="images/image1.jpeg" alt="Marko Mihaljević">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-container">
+            <div class="about-img">
+                <img src="images/image1.jpeg" alt="Marko Mihaljević">
+                <span class="circle-spin"></span>
+            </div>
+
+            <div class="about-content">
+                <h3>Passionate Web Designer & Sports Enthusiast</h3>
+                <p>I am a dedicated fourth-year student at Srednja škola Ilok with a strong passion for crafting clean,
+                    responsive, and visually engaging websites. Over the past four years, I have honed my skills in
+                    frontend development, focusing on HTML and CSS. Outside of coding, fitness and sports are a huge
+                    part of my life. I am an avid bodybuilder and weightlifter, applying the same discipline,
+                    resilience, and consistency from the gym to my web design projects. Beyond the weight room, I also
+                    love staying active and competitive by playing basketball and table tennis. My ultimate goal is to
+                    build intuitive digital solutions that leave a lasting impression while maintaining a balanced and
+                    active lifestyle.</p>
+
+                <div class="about-details">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-user"></i>
+                        <p><strong>Name:</strong> Marko Mihaljević</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-cake-candles"></i>
+                        <p><strong>Birthday:</strong> 31.3.2008</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <p><strong>Degree:</strong> Diploma</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <p><strong>Experience:</strong> 4 years</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <p><strong>Phone:</strong> +38595882432</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p><strong>Email:</strong> markoo.mihaljevic16@gmail.com</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p><strong>Address:</strong> A. Cesarca 48, Ilok, Croatia</p>
+                    </div>
+                </div>
+
+                <div class="btn-box btns">
+                    <a href="#qualifications" class="btn">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications Section -->
+    <section class="qualifications" id="qualifications">
+        <h2 class="heading">My <span>Journey</span></h2>
+
+        <div class="education-row">
+            <!-- Education Column -->
+            <div class="education-column">
+                <h3 class="title">Education</h3>
+                <div class="education-box">
+
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class="fa-solid fa-calendar-days"></i> 2022 - 2026</div>
+                            <h3>Web Design Student</h3>
+                            <p class="institution">Srednja škola Ilok | Ilok, Croatia</p>
+                            <p>Focusing on HTML, CSS, JavaScript, and modern web development principles. Creating
+                                engaging digital experiences.</p>
+                        </div>
+                    </div>
+
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class="fa-solid fa-calendar-days"></i> 2014 - 2022</div>
+                            <h3>Primary Education</h3>
+                            <p class="institution">Osnovna škola | Ilok, Croatia</p>
+                            <p>General primary education with a strong interest in technology and computer science from
+                                an early age.</p>
+                        </div>
+                    </div>
+
+                    <!-- Add more education-content blocks as needed -->
+
+                </div>
+            </div>
+
+            <!-- Experience Column -->
+            <div class="education-column">
+                <h3 class="title">Experience</h3>
+                <div class="education-box">
+
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class="fa-solid fa-calendar-days"></i> 2024 - Present</div>
+                            <h3>Freelance Web Designer</h3>
+                            <p class="institution">Self-Employed | Croatia</p>
+                            <p>Designing and developing responsive, user-friendly websites for local businesses using
+                                HTML and CSS.</p>
+                        </div>
+                    </div>
+
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class="fa-solid fa-calendar-days"></i> 2023 - 2024</div>
+                            <h3>Web Development Intern</h3>
+                            <p class="institution">Tech Studio | Remote</p>
+                            <p>Assisted in the creation of modern web interfaces and maintaining existing client
+                                websites.</p>
+                        </div>
+                    </div>
+
+                    <!-- Add more education-content blocks as needed -->
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-row">
+            <!-- Coding Skills Column -->
+            <div class="skills-column">
+                <h3 class="title">Coding Skills</h3>
+                <div class="skills-box">
+                    <div class="skills-content">
+                        <div class="progress">
+                            <h3>HTML5 <span>90%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="90" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                        <div class="progress">
+                            <h3>CSS3 / SCSS <span>85%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="85" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                        <div class="progress">
+                            <h3>JavaScript <span>70%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                        <div class="progress">
+                            <h3>Responsive Design <span>80%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="80" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Skills Column -->
+            <div class="skills-column">
+                <h3 class="title">Professional Skills</h3>
+                <div class="skills-box">
+                    <div class="skills-content">
+                        <div class="progress">
+                            <h3>Web Design <span>95%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="95" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                        <div class="progress">
+                            <h3>UI / UX Design <span>85%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="85" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                        <div class="progress">
+                            <h3>Problem Solving <span>90%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="90" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                        <div class="progress">
+                            <h3>Communication <span>75%</span></h3>
+                            <div class="bar" role="progressbar" aria-valuenow="75" aria-valuemin="0"
+                                aria-valuemax="100"><span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards" id="awards">
+        <h2 class="heading">My <span>Achievements</span></h2>
+
+        <div class="awards-container">
+            <!-- Award Item -->
+            <div class="award-box">
+                <div class="award-icon">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <h3>Best Web Design Project</h3>
+                <p class="award-issuer">Srednja škola Ilok | 2025</p>
+                <p>Awarded for creating an outstanding student portfolio.</p>
+            </div>
+
+            <!-- Award Item -->
+            <div class="award-box">
+                <div class="award-icon">
+                    <i class="fa-solid fa-medal"></i>
+                </div>
+                <h3>Regional Coding Competition - 2nd Place</h3>
+                <p class="award-issuer">Croatian Ministry of Education | 2024</p>
+                <p>Secured second place in the regional web development championship.</p>
+            </div>
+
+            <!-- Award Item -->
+            <div class="award-box">
+                <div class="award-icon">
+                    <i class="fa-solid fa-certificate"></i>
+                </div>
+                <h3>Excellence in Frontend Development</h3>
+                <p class="award-issuer">Tech Bootcamp | 2023</p>
+                <p>Recognized for outstanding performance and rapid learning.</p>
+            </div>
+
+            <!-- Add more award-box items as needed -->
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="portfolio" id="projects">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+
+        <div class="portfolio-container">
+            <!-- Project Item -->
+            <div class="portfolio-box">
+                <!-- Replace src with your project preview image or a placeholder -->
+                <img src="images/image.png" alt="Project Image">
+                <div class="portfolio-layer">
+                    <h4>Athletic Brand Web Campaigns</h4>
+                    <p>Designed conceptual high-performance landing pages and web experiences for major sports and
+                        fitness brands like Nike, Gymshark, and Spalding.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <!-- Project Item -->
+            <div class="portfolio-box">
+                <!-- Replace src with your project preview image or a placeholder -->
+                <img src="favicon.svg" alt="Website Logo">
+                <div class="portfolio-layer">
+                    <h4>Personal Portfolio Website</h4>
+                    <p>A fully responsive personal portfolio website built with HTML and CSS.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+
+            <!-- Add more portfolio-box items as needed -->
+        </div>
+    </section>
+
+    <!-- Management Section -->
+    <section class="management" id="management">
+        <h2 class="heading">Project <span>Management</span></h2>
+
+        <div class="management-container">
+
+            <!-- Management Item -->
+            <div class="management-box">
+                <h3>School Website Redesign</h3>
+                <div class="management-meta">
+                    <span class="budget"><i class="fa-solid fa-euro-sign"></i> Budget: €500</span>
+                    <span class="duration"><i class="fa-solid fa-clock"></i> Duration: 3 Months</span>
+                </div>
+                <p>Coordinated a small team of students to redesign the official school website, ensuring accessibility
+                    and a modern look.</p>
+            </div>
+
+            <!-- Management Item -->
+            <div class="management-box">
+                <h3>Local Charity Event Site</h3>
+                <div class="management-meta">
+                    <span class="budget"><i class="fa-solid fa-euro-sign"></i> Budget: €200</span>
+                    <span class="duration"><i class="fa-solid fa-clock"></i> Duration: 1 Month</span>
+                </div>
+                <p>Managed the timeline and deliverables for a promotional website dedicated to a local charity
+                    fundraiser.</p>
+            </div>
+
+            <!-- Management Item -->
+            <div class="management-box">
+                <h3>Coding Workshop Organizer</h3>
+                <div class="management-meta">
+                    <span class="budget"><i class="fa-solid fa-euro-sign"></i> Budget: €100</span>
+                    <span class="duration"><i class="fa-solid fa-clock"></i> Duration: 2 Weeks</span>
+                </div>
+                <p>Planned and organized an introductory HTML/CSS workshop for junior students, preparing all learning
+                    materials.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Marko Mihaljević | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Place for custom main.js if you create one for animations/interactions -->
+    <script>
+        // Simple script for sticky header and active link switching
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('header nav a');
+
+        window.onscroll = () => {
+            // Sticky header
+            let header = document.querySelector('header');
+            header.classList.toggle('sticky', window.scrollY > 100);
+
+            // Active nav links
+            sections.forEach(sec => {
+                let top = window.scrollY;
+                let offset = sec.offsetTop - 150;
+                let height = sec.offsetHeight;
+                let id = sec.getAttribute('id');
+
+                if (top >= offset && top < offset + height) {
+                    navLinks.forEach(links => {
+                        links.classList.remove('active');
+                        document.querySelector('header nav a[href*=' + id + ']').classList.add('active');
+                    });
+                }
+            });
+        };
+
+        // Progress bar animation on scroll
+        const progressBars = document.querySelectorAll('.skills-content .progress .bar span');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1 // Trigger when 10% of the bar is visible
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                } else {
+                    // Remove class when out of view so it animates again when scrolling back
+                    entry.target.classList.remove('animate');
+                }
+            });
+        }, observerOptions);
+
+        progressBars.forEach(bar => {
+            observer.observe(bar);
+        });
+    </script>
+</body>
+
+</html>
